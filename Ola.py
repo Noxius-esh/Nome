@@ -1,1 +1,1 @@
-dejejsjsj
+print('c')
